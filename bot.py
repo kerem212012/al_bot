@@ -1,15 +1,13 @@
 import telebot
-from environs import Env
 from google.cloud import dialogflow
 from environs import Env
+
 
 
 env = Env()
 env.read_env()
 session_id ="12345"
 project_id =env.str("PROJECT_ID")
-env = Env()
-env.read_env()
 API_TOKEN =env.str("TG_BOT_TOKEN")
 
 bot = telebot.TeleBot(API_TOKEN)
